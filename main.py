@@ -39,7 +39,7 @@ bot = telebot.TeleBot(API_TOKEN, threaded=True, num_threads=10)
 DB_PATH = "data.db"
 
 # Owner ID
-OWNER_ID = 6767500672
+OWNER_ID = 9160618477
 
 
 def db(q, p=()):
